@@ -1,0 +1,35 @@
+# 源码仓库的 .gitignore（复制为 src/.gitignore，按技术栈增删）
+
+# 密钥、密码与环境变量
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# 真实用户数据与本地数据库
+*.sqlite
+*.sqlite3
+*.db
+data/private/
+
+# 依赖缓存
+node_modules/
+.venv/
+venv/
+__pycache__/
+.pnpm-store/
+
+# 构建产物
+dist/
+build/
+.next/
+out/
+coverage/
+
+# 临时文件与日志
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
